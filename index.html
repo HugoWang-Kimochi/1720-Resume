@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hugo Wang | Portfolio</title>
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/small.css" />
+    <link rel="stylesheet" href="styles/medium.css" />
+    <link rel="stylesheet" href="styles/larger.css" />
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- OPEN GRAPH TAGS -->
+    <meta property="og:title" content="Hugo Wang | Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore my education, technical skills, career goals, and web development projects."
+    />
+    <meta property="og:image" content="https://hugowang-kimochi.github.io/1720-resume/images/opengraph.jpg" />
+    <meta property="og:url" content="https://hugowang-kimochi.github.io/1720-resume/" />
+    <meta property="og:logo" content="https://hugowang-kimochi.github.io/1720-resume/images/logo.svg" />
+    <meta property="og:type" content="website" />
+
+    <!-- FAV ICON LINKS-->
+    <link rel="icon" type="image/png" href="/1720-resume/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/1720-resume/favicon.svg" />
+    <link rel="shortcut icon" href="/1720-resume/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/1720-resume/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Resume" />
+    <link rel="manifest" href="/1720-resume/site.webmanifest" />
+
+    <!-- SCRIPTS -->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/year.js" defer></script>
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <ul>
+        <li>
+          <a href="#about" class="active" aria-label="About Me">
+            <img src="images/nav-about.svg" alt="" width="25" height="25" />
+            <span>About Me</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#education" aria-label="Education">
+            <img src="images/nav-education.svg" alt="" width="25" height="25" />
+            <span>Education</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#career" aria-label="Career Goals">
+            <img src="images/nav-career.svg" alt="" width="25" height="25" />
+            <span>Career Goals</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#technology" aria-label="Technology Stack">
+            <img src="images/nav-technology.svg" alt="" width="25" height="25" />
+            <span>Technology Stack</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#work" aria-label="My Work">
+            <img src="images/nav-work.svg" alt="" width="25" height="25" />
+            <span>My Work</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact" aria-label="Contact">
+            <img src="images/nav-contact.svg" alt="" width="25" height="25" />
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- ABOUT ME -->
+      <article id="about">
+        <div class="about-content">
+          <div class="about-text">
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Hugo Wang.</h1>
+
+            <p class="subtitle">Web Developer &amp; Problem Solver</p>
+
+            <p class="description">
+              I'm a Web Development and Design student at Utah Valley University with a passion for building responsive,
+              functional, and user-friendly web applications.
+            </p>
+
+            <p class="description">
+              With experience in web development and business management, I enjoy combining technology, design, and
+              problem-solving to create meaningful digital experiences.
+            </p>
+
+            <div class="about-buttons">
+              <a href="#work" class="primary-button">View My Work</a>
+              <a href="#contact" class="secondary-button">Contact Me</a>
+            </div>
+          </div>
+
+          <img class="profile-photo" src="images/profile.webp" alt="Portrait of Hugo Wang" width="800" height="1000" />
+        </div>
+      </article>
+
+      <!-- EDUCATION -->
+      <article id="education">
+        <p class="section-label">02 / MY BACKGROUND</p>
+
+        <h2>Education</h2>
+
+        <p class="section-description">My academic journey from computer science to web development and design.</p>
+
+        <div class="timeline">
+          <!-- UTAH VALLEY UNIVERSITY -->
+          <div class="education-card">
+            <p class="education-date">September 2025 – May 2027 (Expected)</p>
+            <h3>Utah Valley University</h3>
+            <p class="degree">B.S. in Web Development &amp; Design</p>
+            <p class="location">Orem, Utah</p>
+            <p class="gpa">GPA: 3.75 / 4.0</p>
+
+            <h4>Relevant Coursework</h4>
+            <ul class="coursework">
+              <li>Information Systems</li>
+              <li>Database Concepts</li>
+              <li>Programming Fundamentals</li>
+              <li>Web Development</li>
+            </ul>
+          </div>
+
+          <!-- UNIVERSITY OF UTAH -->
+          <div class="education-card">
+            <p class="education-date">2021 – 2023</p>
+            <h3>University of Utah</h3>
+            <p class="degree">Coursework toward a B.S. in Computer Science</p>
+            <p class="location">Salt Lake City, Utah</p>
+            <p class="gpa">GPA: 3.50 / 4.0</p>
+          </div>
+
+          <!-- EDMONDS COLLEGE -->
+          <div class="education-card">
+            <p class="education-date">2019 – 2021</p>
+            <h3>Edmonds College</h3>
+            <p class="degree">Associate of Arts (A.A.)</p>
+            <p class="location">Lynnwood, Washington</p>
+            <p class="gpa">GPA: 3.70 / 4.0</p>
+          </div>
+
+          <!-- HIGH SCHOOL -->
+          <div class="education-card">
+            <p class="education-date">2019</p>
+            <h3>Mountlake Terrace High School</h3>
+            <p class="degree">High School Education</p>
+            <p class="location">Mountlake Terrace, Washington</p>
+            <p class="gpa">GPA: 3.80 / 4.0</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- CAREER GOALS -->
+      <article id="career">
+        <p class="section-label">03 / MY DIRECTION</p>
+
+        <h2>Career Goals</h2>
+
+        <p class="section-description">
+          My vision for growing as a developer and building meaningful digital solutions.
+        </p>
+
+        <div class="cards">
+          <!-- FRONTEND DEVELOPMENT -->
+          <div class="career-card">
+            <img src="images/career-frontend.svg" alt="" width="32" height="32" loading="lazy" />
+
+            <h3>Frontend Development</h3>
+
+            <p>Create responsive, accessible, and intuitive web experiences using modern frontend technologies.</p>
+          </div>
+
+          <!-- FULL-STACK DEVELOPMENT -->
+          <div class="career-card">
+            <img src="images/career-fullstack.svg" alt="" width="32" height="32" loading="lazy" />
+
+            <h3>Full-Stack Development</h3>
+
+            <p>Build complete web applications by connecting user interfaces, databases, and backend services.</p>
+          </div>
+
+          <!-- PROFESSIONAL GROWTH -->
+          <div class="career-card">
+            <img src="images/career-growth.svg" alt="" width="32" height="32" loading="lazy" />
+
+            <h3>Professional Growth</h3>
+
+            <p>
+              Continuously expand my technical skills, collaborate with teams, and contribute to real-world projects.
+            </p>
+          </div>
+        </div>
+
+        <!-- LONG-TERM VISION -->
+        <div class="career-vision">
+          <p class="section-label">LONG-TERM VISION</p>
+
+          <h3>Building technology that makes a difference.</h3>
+
+          <p>
+            My long-term goal is to become a well-rounded software developer who combines technical expertise, creative
+            thinking, and business understanding to solve real-world problems.
+          </p>
+        </div>
+      </article>
+
+      <!-- TECHNOLOGY STACK -->
+      <article id="technology">
+        <p class="section-label">04 / MY TOOLKIT</p>
+
+        <h2>Technology Stack</h2>
+
+        <p class="section-description">The technologies and tools I use to build modern web applications.</p>
+
+        <div class="cards">
+          <!-- HTML -->
+          <div class="tech-card">
+            <img src="images/html5.svg" alt="HTML5" width="48" height="48" loading="lazy" />
+            <h3>HTML5</h3>
+            <p>Semantic and accessible web structure.</p>
+          </div>
+
+          <!-- CSS -->
+          <div class="tech-card">
+            <img src="images/css3.svg" alt="CSS3" width="48" height="48" loading="lazy" />
+            <h3>CSS3</h3>
+            <p>Responsive layouts and visual styling.</p>
+          </div>
+
+          <!-- JAVASCRIPT -->
+          <div class="tech-card">
+            <img src="images/javascript.svg" alt="JavaScript" width="48" height="48" loading="lazy" />
+            <h3>JavaScript</h3>
+            <p>Dynamic and interactive web experiences.</p>
+          </div>
+
+          <!-- REACT -->
+          <div class="tech-card">
+            <img src="images/react.svg" alt="React" width="48" height="48" loading="lazy" />
+            <h3>React</h3>
+            <p>Component-based user interfaces.</p>
+          </div>
+
+          <!-- NEXT.JS -->
+          <div class="tech-card">
+            <img src="images/nextjs.svg" alt="Next.js" width="48" height="48" loading="lazy" />
+            <h3>Next.js</h3>
+            <p>Modern React-based web applications.</p>
+          </div>
+
+          <!-- PYTHON -->
+          <div class="tech-card">
+            <img src="images/python.svg" alt="Python" width="48" height="48" loading="lazy" />
+            <h3>Python</h3>
+            <p>Programming, automation, and problem-solving.</p>
+          </div>
+
+          <!-- POSTGRESQL -->
+          <div class="tech-card">
+            <img src="images/postgresql.svg" alt="PostgreSQL" width="48" height="48" loading="lazy" />
+            <h3>PostgreSQL</h3>
+            <p>Relational databases and SQL queries.</p>
+          </div>
+
+          <!-- FIREBASE -->
+          <div class="tech-card">
+            <img src="images/firebase.svg" alt="Firebase" width="48" height="48" loading="lazy" />
+            <h3>Firebase</h3>
+            <p>Cloud databases and backend services.</p>
+          </div>
+
+          <!-- GIT -->
+          <div class="tech-card">
+            <img src="images/git.svg" alt="Git" width="48" height="48" loading="lazy" />
+            <h3>Git</h3>
+            <p>Version control and code management.</p>
+          </div>
+
+          <!-- GITHUB -->
+          <div class="tech-card">
+            <img src="images/github.svg" alt="GitHub" width="48" height="48" loading="lazy" />
+            <h3>GitHub</h3>
+            <p>Code collaboration and project hosting.</p>
+          </div>
+
+          <!-- FIGMA -->
+          <div class="tech-card">
+            <img src="images/figma.svg" alt="Figma" width="48" height="48" loading="lazy" />
+            <h3>Figma</h3>
+            <p>UI/UX design and interactive prototyping.</p>
+          </div>
+
+          <!-- REST APIs -->
+          <div class="tech-card">
+            <img src="images/api.svg" alt="" width="48" height="48" loading="lazy" />
+            <h3>REST APIs</h3>
+            <p>Data exchange and application integration.</p>
+          </div>
+        </div>
+      </article>
+      <!-- MY WORK -->
+      <article id="work">
+        <p class="section-label">05 / SELECTED PROJECTS</p>
+
+        <h2>My Work</h2>
+
+        <p class="section-description">
+          A collection of projects that showcase my skills in development, design, and problem-solving.
+        </p>
+
+        <div class="cards">
+          <!-- INVENTORY MANAGEMENT SYSTEM -->
+          <div class="project-card">
+            <img
+              src="images/inventory.webp"
+              alt="Inventory Management System interface"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">Web Application</p>
+
+              <h3>Inventory Management System</h3>
+
+              <p>
+                A responsive inventory management application featuring product management, stock tracking, search
+                filters, and weekly inventory reporting.
+              </p>
+
+              <ul class="project-tags">
+                <li>React</li>
+                <li>Firebase</li>
+                <li>JavaScript</li>
+                <li>Vite</li>
+              </ul>
+
+              <a
+                class="project-link"
+                href="https://inventory-management-system-pied-theta.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Project &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- URBAN FOOD CONNECTIONS -->
+          <div class="project-card">
+            <img
+              src="images/urban-food.webp"
+              alt="Urban Food Connections website prototype"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">UI/UX Design</p>
+
+              <h3>Urban Food Connections</h3>
+
+              <p>
+                A high-fidelity website prototype designed to connect local farms, volunteers, and communities in Utah
+                through an intuitive digital experience.
+              </p>
+
+              <ul class="project-tags">
+                <li>Figma</li>
+                <li>UI/UX</li>
+                <li>Prototyping</li>
+              </ul>
+
+              <a
+                class="project-link"
+                href="https://www.figma.com/design/8gL9Pf6TG7xYvs6MsSsNCL/High-Fidelity-Prototype?node-id=0-1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Design &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- ANIVERSE MOVIES -->
+          <div class="project-card">
+            <img
+              src="images/movies.webp"
+              alt="AniVerse Movies animated movie catalog"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">Interactive Website</p>
+
+              <h3>AniVerse Movies</h3>
+
+              <p>
+                An interactive animated movie catalog featuring studio-based filtering, dynamically generated movie
+                cards, and detailed movie information.
+              </p>
+
+              <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>ES Modules</li>
+              </ul>
+
+              <a
+                class="project-link"
+                href="https://hugowang-kimochi.github.io/1720-movies/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Project &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- NATIONAL PARKS WEATHER -->
+          <div class="project-card">
+            <img
+              src="images/parks.webp"
+              alt="National Parks Weather application"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">API Integration</p>
+
+              <h3>National Parks Weather</h3>
+
+              <p>
+                A weather application displaying current temperatures, weather conditions, wind speeds, and sunrise and
+                sunset times for Utah's national parks.
+              </p>
+
+              <ul class="project-tags">
+                <li>JavaScript</li>
+                <li>REST API</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+
+              <a
+                class="project-link"
+                href="https://hugowang-kimochi.github.io/1720-weather/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Project &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- UNITED STATES PRESIDENTS -->
+          <div class="project-card">
+            <img
+              src="images/presidents.webp"
+              alt="United States Presidents interactive directory"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">Dynamic Web Development</p>
+
+              <h3>United States Presidents</h3>
+
+              <p>
+                An interactive educational website featuring U.S. presidents, political party filtering, presidential
+                terms, and dynamically generated information cards.
+              </p>
+
+              <ul class="project-tags">
+                <li>JavaScript</li>
+                <li>CSS Grid</li>
+                <li>HTML</li>
+                <li>ES Modules</li>
+              </ul>
+
+              <a
+                class="project-link"
+                href="https://hugowang-kimochi.github.io/1720-presidents/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Project &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- TAG ALONG -->
+          <div class="project-card">
+            <img
+              src="images/pickleball.webp"
+              alt="Tag Along social activities website"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">Responsive Web Design</p>
+
+              <h3>Tag Along</h3>
+
+              <p>
+                A responsive activity website designed to help users discover social activities, explore shared
+                interests, and connect with friends.
+              </p>
+
+              <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Responsive Design</li>
+              </ul>
+
+              <a
+                class="project-link"
+                href="https://hugowang-kimochi.github.io/1720-tagalong/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Project &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CONTACT -->
+      <article id="contact">
+        <p class="section-label">06 / GET IN TOUCH</p>
+
+        <h2>Contact</h2>
+
+        <p class="section-description">Have a question, project idea, or opportunity? I'd love to hear from you.</p>
+
+        <div class="contact-content">
+          <!-- CONTACT INFORMATION -->
+          <div class="contact-info">
+            <h3>Let's work together.</h3>
+
+            <p>I'm interested in web development opportunities, creative projects, and professional connections.</p>
+
+            <div class="contact-item">
+              <img src="images/contact-email.svg" alt="" width="24" height="24" />
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:hugowang1211@gmail.com"> hugowang1211@gmail.com </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <img src="images/linkedin.svg" alt="" width="24" height="24" />
+              <div>
+                <h4>LinkedIn</h4>
+                <a href="https://www.linkedin.com/in/hugohwang/" target="_blank" rel="noopener noreferrer">
+                  Hugo Wang
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <img src="images/github.svg" alt="" width="24" height="24" />
+              <div>
+                <h4>GitHub</h4>
+                <a href="https://github.com/HugoWang-Kimochi" target="_blank" rel="noopener noreferrer"> HugoWang </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <img src="images/contact-location.svg" alt="" width="24" height="24" />
+              <div>
+                <h4>Location</h4>
+                <p>Utah, United States</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CONTACT FORM -->
+          <form class="contact-form" method="get">
+            <h3>Send a Message</h3>
+
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="name" placeholder="Your name" autocomplete="name" required />
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Your email" autocomplete="email" required />
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" required />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Tell me about your project..."
+              required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="social">
+        <a href="https://github.com/HugoWang-Kimochi" target="_blank" rel="noopener noreferrer">
+          <img src="images/icon-github.svg" alt="GitHub" width="16" height="16" />
+        </a>
+
+        <a href="https://www.linkedin.com/in/hugohwang/" target="_blank" rel="noopener noreferrer">
+          <img src="images/icon-linkedin.svg" alt="LinkedIn" width="16" height="16" />
+        </a>
+
+        <a href="https://www.youtube.com/@LofiGirl" target="_blank" rel="noopener noreferrer">
+          <img src="images/icon-youtube.svg" alt="YouTube" width="16" height="16" />
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=100000317223996" target="_blank" rel="noopener noreferrer">
+          <img src="images/icon-facebook.svg" alt="Facebook" width="16" height="16" />
+        </a>
+      </div>
+
+      <p>
+        &copy; <span id="currentyear"></span>
+        &bull; Hugo Wang &bull; DWDD1720
+      </p>
+    </footer>
+  </body>
+</html>
